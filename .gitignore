@@ -26,3 +26,19 @@ node_modules/
 dist/
 .env
 .env.local
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+node_modules/
+dist/
+playwright-report/
+test-results/
+playwright/.cache/
+playwright/.auth/
+.env
+.env.local
